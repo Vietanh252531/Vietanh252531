@@ -24,6 +24,6 @@ They contain no customer data, credentials or production secrets.
 
 ## Browser games
 
-- **Aetherfall — Blade of the Ember Vale** — 3D action-adventure; 14 GamePix plays in the 30 days checked on 2026-12-20.
-- **BEATBACK — Rival Rhythm** — rhythm-memory duels against AI rivals; 6 GamePix plays in the same period.
-- **Starfall Slam Duel** — arcade basketball duels; 3 GamePix plays in the same period.
+- **Aetherfall — Blade of the Ember Vale** — 3D action-adventure.
+- **BEATBACK — Rival Rhythm** — rhythm-memory duels against AI rivals.
+- **Starfall Slam Duel** — arcade basketball duels.
